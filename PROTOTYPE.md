@@ -19,7 +19,9 @@ Clicking on a student card display’s the corresponding student’s advisor and
 ![](https://user-images.githubusercontent.com/49099716/112906832-de21b580-90ba-11eb-85d0-7b618d929e40.png)
 
 ### Student Search
+https://user-images.githubusercontent.com/49099716/112907067-30fb6d00-90bb-11eb-8bfe-804b3565f7da.png
 
 ### Details
+
 
 ### Heroku Link: 
