@@ -16,7 +16,7 @@ Clicking on a student card display’s the corresponding student’s advisor and
 
 ## Example Queries
 ### Advisory Search
-
+![](https://user-images.githubusercontent.com/49099716/112906832-de21b580-90ba-11eb-85d0-7b618d929e40.png)
 
 ### Student Search
 
