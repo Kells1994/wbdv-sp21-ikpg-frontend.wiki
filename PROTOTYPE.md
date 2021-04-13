@@ -5,6 +5,9 @@ We are using Google Sheets API as for the the third party API requirement of our
 
 For the search function in our app we mostly used the sheetsByTitle method for the worksheet on the following link: https://docs.google.com/spreadsheets/d/1nGiiLmtczjO9BaFoSXE4IKQX5EKxqhQ-zLbTpfwGTQU/edit#gid=0
 
+## Preliminary Schema
+![](https://user-images.githubusercontent.com/49099716/114486343-b3b41a00-9bdb-11eb-98da-60c1f5f2dbc2.png)
+
 ## Search criteria
 We have implemented two different search criteria. The first one is the search by advisory. By entering the last name of the student advisor, we would get all a summary of all the students under that advisor. The second search criteria is a search by student. Entering the full name of the student acts like a filter that returns a summary of the student with the name matching the search box. In both cases if the attribute in the search box does not exist we get a pop-up letting the user know there are no results for their search.
 
